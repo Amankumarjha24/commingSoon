@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   description:
     'Free online PDF, image, video and calculator tools. Merge PDFs, compress images to target KB sizes and more, with privacy-focused browser processing.',
   authors: [{ name: 'ToolsforTools Team' }],
+  other: {
+    'google-adsense-account': 'ca-pub-1013135693259720',
+  },
   alternates: {
     canonical: '/',
   },
@@ -59,6 +62,13 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Google AdSense Verification (Script & Meta Tag) */}
+        <meta name="google-adsense-account" content="ca-pub-1013135693259720" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1013135693259720"
+          crossOrigin="anonymous"
+        />
         {/* Anti-FOUC Dark Mode Initializer */}
         <script
           dangerouslySetInnerHTML={{
