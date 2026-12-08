@@ -815,6 +815,34 @@ export const TOOLS_SEO_DATA: Record<string, ToolSeoData> = {
       { slug: 'mute-video', name: 'Mute Video (Remove Sound)', shortDesc: 'Strip audio tracks from video files in one click.' }
     ]
   },
+  'ai-image-detector': {
+    slug: 'ai-image-detector',
+    toolName: 'AI Image Detector',
+    category: 'image',
+    categoryLabel: 'Photo & Image',
+    steps: [
+      { stepNumber: 1, title: 'Select or Drop Image', desc: 'Upload a JPEG, JPG, PNG, or WebP file (up to 25 MB). Magic-byte verification runs locally.' },
+      { stepNumber: 2, title: 'Analyze in Browser', desc: 'Click Analyze Image to run the open-source ONNX Vision Transformer inside a local Web Worker.' },
+      { stepNumber: 3, title: 'Review Estimate Band', desc: 'Check whether the image is classified as Likely AI-generated, Likely human-created, or Inconclusive.' },
+      { stepNumber: 4, title: 'Verify & Reset', desc: 'Review model limitations and click Reset to clear image data and object URLs immediately.' }
+    ],
+    constraints: [
+      { label: 'Supported Input Formats', value: 'JPEG, JPG, PNG, WebP (verified by binary signature)' },
+      { label: 'Model', value: 'onnx-community/ai-image-detect-distilled-ONNX (MIT License, 8-bit quantized)' },
+      { label: 'Size & Dimension Limits', value: 'Up to 25 MB and 8192×8192 px' },
+      { label: 'Privacy', value: '100% Client-Side. Images never leave your device.' }
+    ],
+    faqs: [
+      { q: 'What is an AI image detector?', a: 'An AI image detector analyzes visual patterns using a trained neural classifier to estimate whether an image may be synthetically generated or camera-originated.' },
+      { q: 'Is my photo uploaded to any server?', a: 'No. Image decoding and neural inference run locally in your browser Web Worker. Only the public ONNX model weights (~15 MB) are downloaded on first scan and cached.' },
+      { q: 'Is the detection score proof that an image is fake?', a: 'No. AI image detection is not perfect. Results are estimates and should not be treated as definitive proof of an image\'s origin.' }
+    ],
+    relatedTools: [
+      { slug: 'image-metadata-viewer', name: 'EXIF Metadata Viewer', shortDesc: 'Inspect camera tags & GPS metadata locally.' },
+      { slug: 'image-compressor', name: 'Target KB Image Compressor', shortDesc: 'Compress photos to exact KB sizes in browser.' },
+      { slug: 'image-converter', name: 'Image Format Converter', shortDesc: 'Convert between WebP, PNG, and JPG locally.' }
+    ]
+  },
   'video-geotag-changer': {
     slug: 'video-geotag-changer',
     toolName: 'Video Geo Tag Changer & GPS Location Editor',

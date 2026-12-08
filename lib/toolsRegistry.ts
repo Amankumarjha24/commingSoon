@@ -243,6 +243,19 @@ export const TOOLS: Tool[] = [
     iconColor: 'text-purple-500',
   },
 
+  {
+    slug: 'ai-image-detector',
+    name: 'AI Image Detector',
+    description: 'Check if a photo or artwork may be AI-generated using a client-side Vision Transformer model. 100% private in-browser analysis with zero server uploads.',
+    shortDesc: 'Check AI-generated photos locally in browser',
+    category: 'image',
+    icon: '🕵️',
+    badge: 'new',
+    badgeColor: 'orange',
+    bgColor: 'bg-orange-50',
+    iconColor: 'text-orange-500',
+  },
+
   // 3. Video & Audio Suite
   {
     slug: 'video-to-audio-extractor',
